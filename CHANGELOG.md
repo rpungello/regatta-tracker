@@ -2,6 +2,10 @@
 
 All notable changes to `rpungello/regatta-tracker` will be documented in this file.
 
+## 1.8.2 - 2026-12-22
+
+Update dependencies
+
 ## 1.8.1 - 2026-11-20
 
 Test changelog
