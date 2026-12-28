@@ -4,7 +4,9 @@ services:
     image: "public.ecr.aws/rpungello/regatta-tracker:${IMAGE_TAG:-latest}"
     depends_on:
       - mariadb
+      - meilisearch
       - nightwatch
+      - valkey
     env_file: stack.env
     ports:
       - '${WEB_PORT:-80}:80'
