@@ -13,6 +13,7 @@
         "php": "^8.3",
         "ext-dom": "*",
         "ext-libxml": "*",
+        "ext-pdo": "*",
         "dyrynda/laravel-nullable-fields": "^4.4",
         "laravel/fortify": "^1.21",
         "laravel/framework": "^12.0",
