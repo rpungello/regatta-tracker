@@ -18,10 +18,19 @@ services:
       MARIADB_USER: '${DB_USERNAME}'
       MARIADB_PASSWORD: '${DB_PASSWORD}'
       MARIADB_ROOT_PASSWORD: '${DB_ROOT_PASSWORD}'
+    restart: unless-stopped
   nightwatch:
     image: "laravelphp/nightwatch-agent:v1"
     environment:
       - NIGHTWATCH_TOKEN=${NIGHTWATCH_TOKEN}
     restart: unless-stopped
+  valkey:
+    image: valkey/valkey:latest
+    restart: unless-stopped
+    healthcheck:
+      test: [ "CMD-SHELL", "valkey-cli ping | grep PONG" ]
+      interval: 5s
+      timeout: 3s
+      retries: 5
 volumes:
   mariadb:
